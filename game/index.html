@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>산군: 팔도의 흉수 — 금표 너머</title>
+<meta name="description" content="산의 임금이 자리를 비운 조선 팔도. 나라가 금표로 봉한 땅마다 깨어난 전설의 흉수를, 영물과 인연 맺은 수문장과 술사가 사냥한다.">
+<meta property="og:title" content="산군: 팔도의 흉수">
+<meta property="og:description" content="금표 너머, 조선의 흉수를 사냥하라.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="img/icon.png">
+<style>
+:root { --ink: #07090a; --paper: #efe8d8; --cinnabar: #c8452b; --jade: #3f8f86; --dim: #9a958a; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 17px/1.75 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; }
+.hero img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: drift 40s ease-out forwards; }
+@keyframes drift { from { transform: scale(1.0); } to { transform: scale(1.08) translate(-1%, 0.6%); } }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,9,10,.92) 0%, rgba(7,9,10,.55) 42%, rgba(7,9,10,0) 70%), linear-gradient(0deg, rgba(7,9,10,1) 0%, rgba(7,9,10,0) 35%); }
+.hero .in { position: relative; z-index: 1; padding: 0 6vw 12vh; max-width: 760px; }
+.hero .logo { width: min(520px, 80vw); display: block; margin-bottom: 8px; filter: drop-shadow(0 6px 24px rgba(0,0,0,.6)); }
+.tag { letter-spacing: .5em; color: var(--cinnabar); font-size: 14px; margin: 0 0 18px; }
+.lead { font-size: clamp(17px, 2.2vw, 21px); color: #e6dfcf; max-width: 560px; }
+.cta { display: inline-block; margin-top: 26px; padding: 14px 30px; border: 1px solid var(--cinnabar); color: var(--paper); text-decoration: none; letter-spacing: .2em; background: rgba(200,69,43,.16); }
+.cta small { display: block; font-size: 12px; letter-spacing: .1em; color: var(--dim); }
+section { padding: 14vh 6vw; max-width: 1200px; margin: 0 auto; }
+h2 { font-size: clamp(26px, 4vw, 40px); margin: 0 0 8px; letter-spacing: .02em; }
+h2 + .kicker { color: var(--cinnabar); letter-spacing: .4em; font-size: 13px; margin: 0 0 32px; }
+.kicker { color: var(--cinnabar); letter-spacing: .4em; font-size: 13px; }
+.story { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.story figure { margin: 0; position: relative; overflow: hidden; aspect-ratio: 16/10; }
+.story img, .shots img, .ride img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s ease; }
+.story figure:hover img, .shots figure:hover img { transform: scale(1.05); }
+.story figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 16px 12px; background: linear-gradient(0deg, rgba(7,9,10,.92), rgba(7,9,10,0)); font-size: 15px; }
+.feat { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; margin-top: 24px; }
+.feat div { border-top: 1px solid rgba(239,232,216,.2); padding-top: 18px; }
+.feat b { display: block; font-size: 19px; margin-bottom: 6px; }
+.feat b::before { content: ""; display: inline-block; width: 18px; height: 2px; background: var(--cinnabar); vertical-align: middle; margin-right: 10px; }
+.feat p { margin: 0; color: #cfc8b8; font-size: 15.5px; }
+.ride { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.ride figure { margin: 0; aspect-ratio: 16/9; overflow: hidden; position: relative; }
+.ride figcaption { position: absolute; left: 16px; bottom: 12px; text-shadow: 0 2px 8px #000; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.shots figure { margin: 0; aspect-ratio: 16/9; overflow: hidden; border: 1px solid rgba(239,232,216,.08); }
+.quote { text-align: center; font-size: clamp(20px, 3vw, 30px); line-height: 1.6; padding: 18vh 6vw; background: radial-gradient(ellipse at center, rgba(200,69,43,.12), rgba(7,9,10,0) 60%); }
+.quote small { display: block; margin-top: 14px; font-size: 14px; color: var(--dim); letter-spacing: .2em; }
+footer { padding: 48px 6vw 64px; color: var(--dim); font-size: 14px; border-top: 1px solid rgba(239,232,216,.1); display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+footer a { color: var(--dim); }
+footer img { width: 44px; height: 44px; border-radius: 10px; }
+@media (max-width: 640px) { .ride { grid-template-columns: 1fr; } .hero .in { padding-bottom: 8vh; } }
+@media (prefers-reduced-motion: reduce) { .hero img.bg { animation: none; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="bg" src="img/hero.jpg" alt="새벽 운무 속 백두대간 벼랑 위에 선 수문장과 구름 속 호랑이">
+  <div class="in">
+    <p class="tag">금표 너머</p>
+    <img class="logo" src="img/logo.png" alt="산군: 팔도의 흉수">
+    <p class="lead">산의 임금, 산군이 자리를 비웠다.<br>나라가 금표로 봉한 땅마다 전설의 흉수가 깨어난다.<br>영물과 인연 맺은 자만이 그 너머로 간다.</p>
+    <a class="cta" href="#about">2026년 12월 31일 · App Store<small>무료 · 앱 내 구입 없음</small></a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>봉인된 땅, 깨어난 흉수</h2>
+  <p class="kicker">이야기</p>
+  <div class="story">
+    <figure><img src="img/story1.jpg" alt="" loading="lazy"><figcaption>산군이 사라진 밤, 팔도의 산이 울었다</figcaption></figure>
+    <figure><img src="img/story2.jpg" alt="" loading="lazy"><figcaption>수문장 — 불빛 외뿔과 인연 맺은 칼</figcaption></figure>
+    <figure><img src="img/story3.jpg" alt="" loading="lazy"><figcaption>술사 — 삼족오를 부르는 붉은 철릭</figcaption></figure>
+    <figure><img src="img/story4.jpg" alt="" loading="lazy"><figcaption>금표 돌기둥 아래 잠든 것</figcaption></figure>
+    <figure><img src="img/story5.jpg" alt="" loading="lazy"><figcaption>봉인이 얼을 빨아들인다</figcaption></figure>
+    <figure><img src="img/story6.jpg" alt="" loading="lazy"><figcaption>돌담길 장터, 사냥꾼들이 모이는 곳</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>사냥하는 법</h2>
+  <p class="kicker">특징</p>
+  <div class="feat">
+    <div><b>손끝으로 베는 쿼터뷰 액션</b><p>몰려드는 흉수를 베고, 피하고, 영물을 불러 한 번에 쓸어 낸다. 타격마다 멈칫하는 손맛.</p></div>
+    <div><b>스물아홉 흉수 도감</b><p>메아리범, 불가살이, 외뿔 … 조선 설화의 흉수를 하나씩 잡아 도감을 채운다.</p></div>
+    <div><b>금표 문과 봉인패</b><p>봉인을 깰수록 흉수는 거세지고 보상은 커진다. 깰지, 지킬지는 당신이 정한다.</p></div>
+    <div><b>하늘길</b><p>불빛 외뿔을 타고, 까마귀 떼에 실려 구름바다를 건너 다음 땅으로 내려꽂힌다.</p></div>
+    <div><b>길드와 함께 사냥</b><p>최대 64명의 길드, 넷이 함께 드는 깊은 곳. 혼자서도 끝까지 갈 수 있다.</p></div>
+    <div><b>공정한 무료</b><p>앱 내 구입 없음. 원할 때만 보는 보상형 광고. 강하게 만드는 건 시간과 손뿐.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>구름을 가르며</h2>
+  <p class="kicker">하늘길</p>
+  <div class="ride">
+    <figure><img src="img/ride1.jpg" alt="" loading="lazy"><figcaption>불빛 외뿔</figcaption></figure>
+    <figure><img src="img/ride2.jpg" alt="" loading="lazy"><figcaption>삼족오의 까마귀 떼</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>게임 화면</h2>
+  <p class="kicker">사냥터</p>
+  <div class="shots">
+    <figure><img src="img/shot1.jpg" alt="검은솔숲의 메아리범과 싸우는 수문장" loading="lazy"></figure>
+    <figure><img src="img/shot2.jpg" alt="고장 주인 메아리범의 등장" loading="lazy"></figure>
+    <figure><img src="img/shot3.jpg" alt="밤의 돌담길 장터" loading="lazy"></figure>
+    <figure><img src="img/shot4.jpg" alt="금표 문의 봉인패 깨기" loading="lazy"></figure>
+  </div>
+</section>
+
+<div class="quote">"금표 너머에는 아무도 돌아오지 않았다."<small>— 연화궁 문지기</small></div>
+
+<footer>
+  <img src="img/icon.png" alt="">
+  <span>산군: 팔도의 흉수 · © 2026 onsaemigol</span>
+  <a href="../">지원</a><a href="../privacy/">개인정보처리방침</a><a href="../terms/">이용약관</a><a href="../delete/">계정 삭제</a><a href="../en.html" lang="en">English</a>
+</footer>
+</body>
+</html>
