@@ -18,7 +18,10 @@
 <li><b>Age check and consent</b>: We block sign-up by children under 14 and record which version of the Terms you accepted.</li>
 <li><b>Saving progress</b>: character (class, look, level, stats), currency (nyang), gear and consumables, story and quest progress, seal records, bestiary and settings. Currency and enhancement results are validated by server-side security rules to prevent cheating.</li>
 <li><b>Nickname</b>: reserving a unique nickname and showing it to other players.</li>
-<li><b>Guilds and co-op hunting</b>: finding guild rooms and connecting players in the same room in real time.</li>
+<li><b>Channels and co-op hunting</b>: finding channel rooms and connecting players in the same room in real time.</li>
+<li><b>Reports and blocks</b>: reviewing reports you send (offensive names, harassment, cheating, etc.) and hiding players you block from your screen.</li>
+<li><b>Game settings</b>: fetching game settings such as event periods and reward rates from the server.</li>
+<li><b>Rankings and titles</b>: building the weekly "Hall of Ridges" rankings from the highest ridge you crossed this week and when you first crossed it, and the level board from level and experience; titles (Ridgewalker, Warden of Ridges, Mountain Lord) are set from the results and shown to other players.</li>
 <li><b>Ads</b>: rewarded ads only when you choose to watch them. Ads are never offered during combat.</li>
 </ul>
 <h2>2. Data we process</h2>
@@ -27,21 +30,24 @@
 <tr><td>Sign-in</td><td>Apple or Google account identifier, email address (if provided; a relay address if you use Apple's Hide My Email), in-service account ID</td><td>Received from Apple/Google at sign-in</td></tr>
 <tr><td>Sign-up</td><td>Year and month of birth (for the age check; no day), accepted Terms version and time</td><td>Entered by you at sign-up</td></tr>
 <tr><td>Profile & settings</td><td>Nickname, character class and look (male/female), settings (sound, vibration, language, graphics)</td><td>Entered or set by you</td></tr>
-<tr><td>Game data</td><td>Level, experience, stats, currency, gear, consumables, enhancement history, story/quest/seal progress, bestiary, rewarded-ad counts and times</td><td>Generated while playing</td></tr>
-<tr><td>Guilds & co-op</td><td>Epic Online Services product user ID, guild room info, device identifier, IP address, connection status</td><td>Generated when joining a guild room</td></tr>
+<tr><td>Game data</td><td>Level, experience, stats, currency, gear, consumables, enhancement history, story/quest/seal progress, bestiary, weekly ridge record (ridge and first-crossed time), titles, outfit worn, rewarded-ad counts and times (e.g. experience boost, doubled settlement)</td><td>Generated while playing</td></tr>
+<tr><td>Rankings</td><td>Nickname, class, look (male/female) and outfit worn, level (and experience on the level board), this week's highest ridge and first-crossed time — stored with your in-service account identifier in shared ranking documents</td><td>Generated when a hunt is settled and when the rankings screen is opened</td></tr>
+<tr><td>Channels & co-op</td><td>Epic Online Services product user ID, in-service account ID, nickname, outfit worn, title and your spot in the channel yard (to draw you on other players' screens), channel room info, device identifier, IP address, connection status</td><td>Generated when joining a channel room</td></tr>
+<tr><td>Reports & blocks</td><td>In-service account IDs of the reporter and the reported player, the reported player's name, the chosen reason, where it happened, time / your list of blocked players</td><td>Sent by you when you report or block</td></tr>
+<tr><td>Game settings</td><td>Firebase installation ID (one per app install)</td><td>Generated when the app starts</td></tr>
 <tr><td>Ads</td><td>Advertising ID (iOS IDFA only if you allow tracking; Android advertising ID), device info, IP address, ad viewing history</td><td>Collected by the ad SDK when ads are shown</td></tr>
 </table>
 <p>We do not collect national ID numbers, payment information, location, contacts, photos or sensitive data. The Game has no in-app purchases.</p>
-<p><b>Visible to other players</b>: nickname, character class, look and level, guild name and member list. Your email and sign-in account details are never shown.</p>
+<p><b>Visible to other players</b>: nickname, character class, look, outfit worn and level, title, channel name and member list, and rankings (readable by any signed-in player — this week's ridge record and time, the level board, and last week's top 100 names shown on the market lanterns). Your email and sign-in account details are never shown.</p>
 <p>During co-op play, devices may connect directly to reduce latency, which can expose your IP address to the other device. Otherwise traffic is relayed through Epic Online Services servers.</p>
 <h2>3. Retention</h2>
-<ul><li>Account, profile and game data are kept <b>until you delete your account</b> and destroyed immediately upon deletion. Backup copies are overwritten within 30 days.</li><li>Information that must be kept by law is stored separately for the required period.</li></ul>
+<ul><li>Account, profile and game data are kept <b>until you delete your account</b> and destroyed immediately upon deletion. Your rows are removed from seven ranking documents (this week and last week for all, Gatekeeper and Sorcerer, plus the level board). Backup copies are overwritten within 30 days.</li><li>Information that must be kept by law is stored separately for the required period.</li></ul>
 <h2>4. Third-party provision</h2>
 <p>We do not provide personal information to third parties, except where required by law or by lawful request of investigative authorities.</p>
 <h2>5. Processors</h2>
 <table><tr><th>Processor</th><th>Task</th></tr>
-<tr><td>Google LLC (Firebase)</td><td>Authentication, game data storage (Firestore), app integrity (App Check)</td></tr>
-<tr><td>Epic Games, Inc. (Epic Online Services)</td><td>Guild rooms, real-time co-op connection and relay</td></tr>
+<tr><td>Google LLC (Firebase)</td><td>Authentication, game data storage (Firestore), app integrity (App Check), game settings delivery (Remote Config)</td></tr>
+<tr><td>Epic Games, Inc. (Epic Online Services)</td><td>Channel rooms, real-time co-op connection and relay</td></tr>
 <tr><td>Unity Technologies (Unity LevelPlay)</td><td>Rewarded ad delivery and measurement</td></tr></table>
 <h2>6. International transfers</h2>
 <p>The processors above handle data on servers outside Korea (e.g. the United States), transmitted over the network when you use the related features: Google (<a href="https://firebase.google.com/support/privacy">privacy</a>), Epic Games (<a href="https://www.epicgames.com/site/privacypolicy">privacy</a>), Unity (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy</a>). You can stop transfers by deleting your account; ad-related transfers can be reduced by not watching ads or limiting ad tracking on your device.</p>
@@ -60,7 +66,7 @@
 <h2>13. Contact</h2>
 <p>Privacy officer: onsaemigol (individual developer) · <a href="mailto:onsaemigol@gmail.com">onsaemigol@gmail.com</a></p>
 <h2>14. Changes</h2>
-<p>We will announce changes in the Game and on this page 7 days in advance (30 days for changes unfavorable to you). History: December 1, 2026 — first version.</p>
+<p>We will announce changes in the Game and on this page 7 days in advance (30 days for changes unfavorable to you). History: December 1, 2026 — first version. Revised November 26, 2026 (before taking effect): rankings and titles, outfit and title visible to other players, ranking rows removed from seven places on account deletion, rewarded-ad records (experience boost, doubled settlement). Revised December 1, 2026 (before taking effect): "guild" renamed "channel" to match the Game, added report and block records, game settings (Firebase installation ID), and the in-service account ID and yard spot sent to Epic Online Services (sections 1, 2, 5, 6).</p>
 <footer>© 2026 onsaemigol</footer>
 </main>
 </body>

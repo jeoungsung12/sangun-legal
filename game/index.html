@@ -43,6 +43,8 @@ h2 + .kicker { color: var(--cinnabar); letter-spacing: .4em; font-size: 13px; ma
 .ride figure { margin: 0; aspect-ratio: 16/9; overflow: hidden; position: relative; }
 .ride figcaption { position: absolute; left: 16px; bottom: 12px; text-shadow: 0 2px 8px #000; }
 .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.shots figure.wide { grid-column: 1 / -1; aspect-ratio: 21/9; }
+.teaser { width: 100%; display: block; background: #000; border: 1px solid rgba(239,232,216,.12); box-shadow: 0 20px 60px rgba(0,0,0,.6); }
 .shots figure { margin: 0; aspect-ratio: 16/9; overflow: hidden; border: 1px solid rgba(239,232,216,.08); }
 .quote { text-align: center; font-size: clamp(20px, 3vw, 30px); line-height: 1.6; padding: 18vh 6vw; background: radial-gradient(ellipse at center, rgba(200,69,43,.12), rgba(7,9,10,0) 60%); }
 .quote small { display: block; margin-top: 14px; font-size: 14px; color: var(--dim); letter-spacing: .2em; }
@@ -83,10 +85,10 @@ footer img { width: 44px; height: 44px; border-radius: 10px; }
   <p class="kicker">특징</p>
   <div class="feat">
     <div><b>손끝으로 베는 쿼터뷰 액션</b><p>몰려드는 흉수를 베고, 피하고, 영물을 불러 한 번에 쓸어 낸다. 타격마다 멈칫하는 손맛.</p></div>
-    <div><b>스물아홉 흉수 도감</b><p>메아리범, 불가살이, 외뿔 … 조선 설화의 흉수를 하나씩 잡아 도감을 채운다.</p></div>
-    <div><b>금표 문과 봉인패</b><p>봉인을 깰수록 흉수는 거세지고 보상은 커진다. 깰지, 지킬지는 당신이 정한다.</p></div>
+    <div><b>스물아홉 흉수 도감</b><p>메아리범, 불가살이, 외뿔 … 조선 설화의 흉수를 하나씩 거두어 도감을 채운다.</p></div>
+    <div><b>금표 문과 봉인패</b><p>봉인을 풀수록 흉수는 거세지고 보상은 커진다. 풀지, 지킬지는 당신이 정한다.</p></div>
     <div><b>하늘길</b><p>불빛 외뿔을 타고, 까마귀 떼에 실려 구름바다를 건너 다음 땅으로 내려꽂힌다.</p></div>
-    <div><b>길드와 함께 사냥</b><p>최대 64명의 길드, 넷이 함께 드는 깊은 곳. 혼자서도 끝까지 갈 수 있다.</p></div>
+    <div><b>채널과 함께 사냥</b><p>최대 64명이 모이는 채널, 넷이 함께 나서는 사냥패. 혼자서도 끝까지 갈 수 있다.</p></div>
     <div><b>공정한 무료</b><p>앱 내 구입 없음. 원할 때만 보는 보상형 광고. 강하게 만드는 건 시간과 손뿐.</p></div>
   </div>
 </section>
@@ -101,13 +103,20 @@ footer img { width: 44px; height: 44px; border-radius: 10px; }
 </section>
 
 <section>
+  <h2>예고편</h2>
+  <p class="kicker">티저</p>
+  <video class="teaser" controls playsinline preload="metadata" poster="img/teaser_poster.jpg" src="img/teaser.mp4"></video>
+</section>
+
+<section>
   <h2>게임 화면</h2>
   <p class="kicker">사냥터</p>
   <div class="shots">
-    <figure><img src="img/shot1.jpg" alt="검은솔숲의 메아리범과 싸우는 수문장" loading="lazy"></figure>
-    <figure><img src="img/shot2.jpg" alt="고장 주인 메아리범의 등장" loading="lazy"></figure>
-    <figure><img src="img/shot3.jpg" alt="밤의 돌담길 장터" loading="lazy"></figure>
-    <figure><img src="img/shot4.jpg" alt="금표 문의 봉인패 깨기" loading="lazy"></figure>
+    <figure class="wide"><img src="img/play2.jpg" alt="불가살이와 싸우는 수문장과 쇳물 불길" loading="lazy"></figure>
+    <figure><img src="img/play1.jpg" alt="검은솔숲에서 메아리범과 싸우는 술사" loading="lazy"></figure>
+    <figure><img src="img/play5.jpg" alt="돌담길 마당의 흉수 무리에 불꽃을 쏟는 술사" loading="lazy"></figure>
+    <figure><img src="img/play3.jpg" alt="불가살이의 등장" loading="lazy"></figure>
+    <figure><img src="img/play4.jpg" alt="불빛 외뿔을 부르는 수문장" loading="lazy"></figure>
   </div>
 </section>
 
