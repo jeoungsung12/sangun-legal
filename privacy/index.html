@@ -55,7 +55,8 @@
 <h2>5. 처리 위탁</h2>
 <table>
 <tr><th>수탁자</th><th>위탁 업무</th></tr>
-<tr><td>Google LLC (Firebase)</td><td>로그인 인증, 게임 데이터 저장(Firestore), 앱 무결성 확인(App Check), 게임 설정값 전달(Remote Config)</td></tr>
+<tr><td>Google LLC (Firebase)</td><td>로그인 인증, 앱 무결성 확인(App Check), 게임 설정값 전달(Remote Config)</td></tr>
+<tr><td>Cloudflare, Inc. (Workers · D1)</td><td>게임 데이터 저장과 서버 판정(계정·진행·가방·채널·순위·신고·차단 기록)</td></tr>
 <tr><td>Epic Games, Inc. (Epic Online Services)</td><td>채널 방 찾기, 함께 사냥의 실시간 연결과 중계</td></tr>
 <tr><td>Unity Technologies (Unity LevelPlay)</td><td>보상형 광고 표시와 광고 성과 측정</td></tr>
 </table>
@@ -64,7 +65,8 @@
 <p>위 수탁자는 국외 서버에서 정보를 처리합니다. 이용자가 해당 기능을 쓸 때 네트워크로 전송됩니다.</p>
 <table>
 <tr><th>이전받는 자 (연락처)</th><th>국가</th><th>항목</th><th>목적</th><th>보유 기간</th></tr>
-<tr><td>Google LLC (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>)</td><td>미국 등</td><td>계정 식별자, 이메일, 태어난 해·달, 닉네임, 게임 데이터, 순위, 신고·차단 기록, Firebase 설치 식별자</td><td>5항의 위탁 업무</td><td>3항과 같음</td></tr>
+<tr><td>Google LLC (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>)</td><td>미국 등</td><td>계정 식별자, 이메일, Firebase 설치 식별자</td><td>5항의 위탁 업무</td><td>3항과 같음</td></tr>
+<tr><td>Cloudflare, Inc. (<a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com 개인정보처리방침</a>)</td><td>미국 등(가까운 데이터 센터)</td><td>계정 식별자, 태어난 해·달, 닉네임, 게임 데이터, 순위, 신고·차단 기록, 요청을 처리하는 동안의 IP 주소</td><td>5항의 위탁 업무</td><td>3항과 같음(IP 주소는 저장하지 않음)</td></tr>
 <tr><td>Epic Games, Inc. (<a href="https://www.epicgames.com/site/privacypolicy">epicgames.com 개인정보처리방침</a>)</td><td>미국 등</td><td>온라인 서비스 사용자 ID, 서비스 내 계정 식별자, 닉네임·입은 옷·칭호·마당 안의 자리, 기기 식별자, IP 주소, 채널 방 정보</td><td>채널·함께 사냥 연결</td><td>계정 삭제 시까지 또는 수탁자 정책에 따름</td></tr>
 <tr><td>Unity Technologies (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com 개인정보</a>)</td><td>미국 등</td><td>광고 식별자, 기기 정보, IP 주소, 광고 시청 기록</td><td>광고 표시·측정</td><td>수탁자 정책에 따름</td></tr>
 </table>
@@ -121,7 +123,7 @@
 
 <h2>15. 시행일과 변경 이력</h2>
 <p>이 방침은 2026년 12월 1일부터 적용됩니다. 내용이 바뀌면 시행 7일 전(이용자에게 불리한 변경은 30일 전)부터 게임 안 공지와 이 페이지로 알립니다.</p>
-<ul><li>2026년 12월 1일: 최초 제정</li><li>고친 날 2026년 11월 26일(시행 전): 순위와 칭호(1·2·3항), 다른 이용자에게 보이는 입은 옷·칭호, 계정 삭제 때 순위 일곱 곳에서 지움, 광고 보상 기록(경험치 덤·정산 두 배)을 더함</li><li>고친 날 2026년 12월 1일(시행 전): 게임 안 이름에 맞춰 '길드'를 '채널'로, 신고·차단 기록과 게임 설정값(Firebase 설치 식별자), 채널에서 Epic Online Services로 가는 서비스 내 계정 식별자·마당 안 자리를 더함(1·2·5·6항)</li></ul>
+<ul><li>2026년 12월 1일: 최초 제정</li><li>고친 날 2026년 11월 26일(시행 전): 순위와 칭호(1·2·3항), 다른 이용자에게 보이는 입은 옷·칭호, 계정 삭제 때 순위 일곱 곳에서 지움, 광고 보상 기록(경험치 덤·정산 두 배)을 더함</li><li>고친 날 2026년 12월 1일(시행 전): 게임 안 이름에 맞춰 '길드'를 '채널'로, 신고·차단 기록과 게임 설정값(Firebase 설치 식별자), 채널에서 Epic Online Services로 가는 서비스 내 계정 식별자·마당 안 자리를 더함(1·2·5·6항)</li><li>고친 날 2026년 12월 11일: 게임 데이터 저장·판정을 맡는 Cloudflare, Inc.를 처리 위탁·국외 이전에 더하고, Google(Firebase)의 위탁 업무에서 게임 데이터 저장을 뺌(5·6항)</li></ul>
 <footer>© 2026 정성윤</footer>
 </main>
 </body>
